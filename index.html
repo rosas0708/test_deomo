@@ -1,0 +1,980 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<title data-i18n="title_home">Home</title>
+<!-- for-mobile-apps -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="" />
+
+    <script>
+        addEventListener("load", function () {
+            setTimeout(hideURLbar, 0);
+        }, false);
+
+        function hideURLbar() {
+            window.scrollTo(0, 1);
+        }
+    </script>
+	
+	<!-- css files -->
+    <link href="css/bootstrap.css" rel='stylesheet' type='text/css' /><!-- bootstrap css -->
+    <link href="css/style.css" rel='stylesheet' type='text/css' /><!-- custom css -->
+    <link href="css/font-awesome.min.css" rel="stylesheet"><!-- fontawesome css -->
+	<!-- //css files -->
+	
+	<!-- google fonts -->
+	<link href="http://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&amp;subset=devanagari,latin-ext" rel="stylesheet">
+
+	<!-- //google fonts -->
+	
+</head>
+<body>
+<!-- //header -->
+<header>
+	<div class="container">
+		<!-- top header -->
+		<div class="row top_header pt-3">
+			<!-- <div class="col-lg-2 col-md-3 col-sm-4 col-5 lang-col">
+				<div class="lang-switcher">
+	<div class="lang-toggle">
+		<span class="lang-icon fa fa-globe"></span>
+		<a href="?lang=zh" class="lang-link" data-lang="zh" data-i18n="lang_zh">CH</a>
+		<span class="lang-sep">/</span>
+		<a href="?lang=en" class="lang-link" data-lang="en" data-i18n="lang_en">EN</a>
+	</div>
+</div>
+			</div> -->
+			<div class="col-lg-6 col-md-5 col-sm-5 col-4 top-grid">
+				<span class="fa ml-3 fa-envelope-open-o"></span>
+				<p class=""> <a href="mailto:rachel@joinedlink.com">rachel@joinedlink.com</a> <span class="block" data-i18n="top_contact_support">Contact Support</span> </p>
+			</div>
+			<div class="col-lg-4 col-md-4 col-sm-3 col-3 top-grid pl-0">
+				<span class="fa ml-3 fa-phone"></span>
+				<p class=""> +86-17802096929 <span class="block" data-i18n="top_helpline">24/7 Helpline</span> </p>
+			</div>
+			<div class="col-lg-2 col-md-3 col-sm-4 col-5 lang-col">
+				<div class="lang-switcher">
+	<div class="lang-toggle">
+		<span class="lang-icon fa fa-globe"></span>
+		<a href="?lang=zh" class="lang-link" data-lang="zh" data-i18n="lang_zh">CH</a>
+		<span class="lang-sep">/</span>
+		<a href="?lang=en" class="lang-link" data-lang="en" data-i18n="lang_en">EN</a>
+	</div>
+</div>
+			</div>
+		</div>
+		<!-- top header -->
+		<!-- nav -->
+		<nav class="pt-2">
+			<div id="logo">
+				<h1> <a href="index.html" data-i18n="header_title">Joined Link Logistics Co., Ltd.</a></h1>
+			</div>
+			<label for="drop" class="toggle" data-i18n="nav_menu">Menu</label>
+			<input type="checkbox" id="drop" />
+			<ul class="menu mt-md-2 ml-auto">
+				<li class="mr-lg-4 mr-2 active"><a href="index.html" data-i18n="nav_home">Home</a></li>
+				<li class="mr-lg-4 mr-2 services-nav"><a href="service-detail.html?service=sea" data-i18n="nav_services">Services</a>
+					<ul class="service-submenu">
+						<li><a href="service-detail.html?service=sea" data-i18n="service_sea_title">Ocean Freight</a></li>
+						<li><a href="service-detail.html?service=truck" data-i18n="service_truck_title">Land Freight</a></li>
+						<li><a href="service-detail.html?service=air" data-i18n="service_air_title">Air Freight</a></li>
+						<li><a href="service-detail.html?service=rail" data-i18n="service_rail_title">Rail Freight</a></li>
+						<li><a href="service-detail.html?service=container" data-i18n="service_container_title">Container Services</a></li>
+						<li><a href="service-detail.html?service=drayage" data-i18n="service_drayage_title">Drayage & Trucking</a></li>
+						<li><a href="service-detail.html?service=customs" data-i18n="service_customs_title">Customs Clearance</a></li>
+						<li><a href="service-detail.html?service=warehousing" data-i18n="service_warehousing_title">Warehousing and Storage</a></li>
+						<li><a href="service-detail.html?service=special" data-i18n="service_special_title">Special Containers</a></li>
+						<li><a href="service-detail.html?service=dg" data-i18n="service_dg_title">Dangerous Goods</a></li>
+						<li><a href="service-detail.html?service=insurance" data-i18n="service_insurance_title">Insurance</a></li>
+					</ul>
+				</li>
+				<li class="mr-lg-4 mr-2 about-nav">
+					<a href="about.html" data-i18n="nav_about">About Us</a>
+					<ul class="service-submenu">
+						<li><a href="about-detail.html?section=profile" data-i18n="about_nav_profile">Company Profile</a></li>
+						<li><a href="about-detail.html?section=philosophy" data-i18n="about_nav_philosophy">Service Philosophy</a></li>
+						<li><a href="about-detail.html?section=org" data-i18n="about_nav_org">Organization Structure</a></li>
+						<li><a href="about-detail.html?section=partners" data-i18n="about_nav_partners">Partners</a></li>
+					</ul>
+				</li>
+				<li class="mr-lg-4 mr-2"><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+				<li class=""><a href="#subscribe" data-i18n="nav_subscribe">Subscribe</a></li>
+				
+			</ul>
+			</nav>
+		<!-- //nav -->
+	</div>
+</header>
+<!-- //header -->
+		
+<!-- banner -->
+<section class="banner position-relative" id="home">
+	<div class="container">
+		<div class="banner-text">
+			<div class="slider-info">
+				<div class="agileinfo-logo mt-lg-5">
+					<h2 data-i18n="banner_heading">Shipping From China <br> To All Over The World</h2>
+					<a href="contact.html" data-i18n="banner_cta">Contact Us</a>
+				</div>
+			</div>
+		</div>
+		<!-- <div class="choose text-center position-absolute d-lg-flex">
+			<div class="choose-icon">
+				<span class="fa fa-ship" aria-hidden="true"></span>
+				<div class=" choose-grid">
+					<h3 class="mt-4" data-i18n="service_sea_title">Ocean Freight</h3>
+					<p class="" data-i18n="service_sea_desc">Ocean Freight Forwarding of LCL, FCL, RO/RO, Break Bulk vessel (door to door).</p>
+				</div>
+			</div>
+			<div class="choose-icon">
+				<span class="fa fa-truck" aria-hidden="true"></span>
+				<div class="choose-grid">
+					<h3 class="mt-4" data-i18n="service_truck_title">Land Freight</h3>
+					<p class="" data-i18n="service_truck_desc">Inland transportation via truck.</p>
+				</div>
+			</div>
+			<div class="choose-icon">
+				<span class="fa fa-plane" aria-hidden="true"></span>
+				<div class="choose-grid">
+					<h3 class="mt-4" data-i18n="service_air_title">Air Freight</h3>
+					<p class="" data-i18n="service_air_desc">Air Freight Forwarding (door to door).</p>
+				</div>
+			</div>
+			<div class="choose-icon">
+				<span class="fa fa-train" aria-hidden="true"></span>
+				<div class="choose-grid">
+					<h3 class="mt-4" data-i18n="service_rail_title">Rail Freight</h3>
+					<p class="" data-i18n="service_rail_desc">Rail Freight services.</p>
+				</div>
+			</div>
+			<div class="choose-icon">
+				<span class="fa fa-cube" aria-hidden="true"></span>
+				<div class="choose-grid">
+					<h3 class="mt-4" data-i18n="service_container_title">Container Services</h3>
+					<p class="" data-i18n="service_container_desc">Full container load (FCL) and less than container load (LCL) options.</p>
+				</div>
+			</div>
+			<div class="choose-icon">
+				<span class="fa fa-truck" aria-hidden="true"></span>
+				<div class="choose-grid">
+					<h3 class="mt-4" data-i18n="service_drayage_title">Drayage/Trucking</h3>
+					<p class="" data-i18n="service_drayage_desc">Flexible drayage and first/last mile trucking services.</p>
+				</div>
+			</div>
+			<div class="choose-icon">
+				<span class="fa fa-file-text" aria-hidden="true"></span>
+				<div class="choose-grid">
+					<h3 class="mt-4" data-i18n="service_customs_title">Customs Clearance</h3>
+					<p class="" data-i18n="service_customs_desc">Professional customs declaration and clearance support.</p>
+				</div>
+			</div>
+			<div class="choose-icon">
+				<span class="fa fa-building" aria-hidden="true"></span>
+				<div class="choose-grid">
+					<h3 class="mt-4" data-i18n="service_warehousing_title">Warehousing</h3>
+					<p class="" data-i18n="service_warehousing_desc">Secure storage and inventory management services.</p>
+				</div>
+			</div>
+			<div class="choose-icon">
+				<span class="fa fa-cubes" aria-hidden="true"></span>
+				<div class="choose-grid">
+					<h3 class="mt-4" data-i18n="service_special_title">Special Containers</h3>
+					<p class="" data-i18n="service_special_desc">Temperature-controlled, open-top and other special containers.</p>
+				</div>
+			</div>
+			<div class="choose-icon">
+				<span class="fa fa-exclamation-triangle" aria-hidden="true"></span>
+				<div class="choose-grid">
+					<h3 class="mt-4" data-i18n="service_dg_title">Dangerous Goods</h3>
+					<p class="" data-i18n="service_dg_desc">Hazardous materials declaration and safe handling.</p>
+				</div>
+			</div>
+			<div class="choose-icon">
+				<span class="fa fa-shield" aria-hidden="true"></span>
+				<div class="choose-grid">
+					<h3 class="mt-4" data-i18n="service_insurance_title">Insurance</h3>
+					<p class="" data-i18n="service_insurance_desc">Cargo insurance options for full protection.</p>
+				</div>
+			</div>
+		</div> -->
+	</div>
+</section>
+
+<section class="services py-5" id="services">
+	<div class="container py-md-3">
+		<h2 class="heading text-center mb-sm-5 mb-4" data-i18n="choose_title">主营业务</h2>
+		<div class="choose choose-services text-center d-lg-flex justify-content-center">
+	<a class="choose-icon choose-link" href="service-detail.html?service=sea">
+		<span class="fa fa-ship" aria-hidden="true"></span>
+		<div class=" choose-grid">
+			<h3 class="mt-4" data-i18n="service_sea_title">Ocean Freight</h3>
+			<p class="" data-i18n="service_sea_desc">Ocean Freight Forwarding of LCL, FCL, RO/RO, Break Bulk vessel (door to door).</p>
+		</div>
+	</a>
+	<a class="choose-icon choose-link" href="service-detail.html?service=truck">
+		<span class="fa fa-truck" aria-hidden="true"></span>
+		<div class="choose-grid">
+			<h3 class="mt-4" data-i18n="service_truck_title">Land Freight</h3>
+			<p class="" data-i18n="service_truck_desc">Inland transportation via truck.</p>
+		</div>
+	</a>
+	<a class="choose-icon choose-link" href="service-detail.html?service=air">
+		<span class="fa fa-plane" aria-hidden="true"></span>
+		<div class="choose-grid">
+			<h3 class="mt-4" data-i18n="service_air_title">Air Freight</h3>
+			<p class="" data-i18n="service_air_desc">Air Freight Forwarding (door to door).</p>
+		</div>
+	</a>
+	<a class="choose-icon choose-link" href="service-detail.html?service=rail">
+		<span class="fa fa-train" aria-hidden="true"></span>
+		<div class="choose-grid">
+			<h3 class="mt-4" data-i18n="service_rail_title">Rail Freight</h3>
+			<p class="" data-i18n="service_rail_desc">Rail Freight services.</p>
+		</div>
+	</a>
+	<a class="choose-icon choose-link" href="service-detail.html?service=container">
+		<span class="fa fa-cube" aria-hidden="true"></span>
+		<div class="choose-grid">
+			<h3 class="mt-4" data-i18n="service_container_title">Container Services</h3>
+			<p class="" data-i18n="service_container_desc">Full container load (FCL) and less than container load (LCL) options.</p>
+		</div>
+	</a>
+	<a class="choose-icon choose-link" href="service-detail.html?service=drayage">
+		<span class="fa fa-truck" aria-hidden="true"></span>
+		<div class="choose-grid">
+			<h3 class="mt-4" data-i18n="service_drayage_title">Drayage/Trucking</h3>
+			<p class="" data-i18n="service_drayage_desc">Flexible drayage and first/last mile trucking services.</p>
+		</div>
+	</a>
+	<a class="choose-icon choose-link" href="service-detail.html?service=customs">
+		<span class="fa fa-file-text" aria-hidden="true"></span>
+		<div class="choose-grid">
+			<h3 class="mt-4" data-i18n="service_customs_title">Customs Clearance</h3>
+			<p class="" data-i18n="service_customs_desc">Professional customs declaration and clearance support.</p>
+		</div>
+	</a>
+	<a class="choose-icon choose-link" href="service-detail.html?service=warehousing">
+		<span class="fa fa-building" aria-hidden="true"></span>
+		<div class="choose-grid">
+			<h3 class="mt-4" data-i18n="service_warehousing_title">Warehousing</h3>
+			<p class="" data-i18n="service_warehousing_desc">Secure storage and inventory management services.</p>
+		</div>
+	</a>
+	<a class="choose-icon choose-link" href="service-detail.html?service=special">
+		<span class="fa fa-cubes" aria-hidden="true"></span>
+		<div class="choose-grid">
+			<h3 class="mt-4" data-i18n="service_special_title">Special Containers</h3>
+			<p class="" data-i18n="service_special_desc">Temperature-controlled, open-top and other special containers.</p>
+		</div>
+	</a>
+	<a class="choose-icon choose-link" href="service-detail.html?service=dg">
+		<span class="fa fa-exclamation-triangle" aria-hidden="true"></span>
+		<div class="choose-grid">
+			<h3 class="mt-4" data-i18n="service_dg_title">Dangerous Goods</h3>
+			<p class="" data-i18n="service_dg_desc">Hazardous materials declaration and safe handling.</p>
+		</div>
+	</a>
+	<a class="choose-icon choose-link" href="service-detail.html?service=insurance">
+		<span class="fa fa-shield" aria-hidden="true"></span>
+		<div class="choose-grid">
+			<h3 class="mt-4" data-i18n="service_insurance_title">Insurance</h3>
+			<p class="" data-i18n="service_insurance_desc">Cargo insurance options for full protection.</p>
+		</div>
+	</a>
+		</div>
+	</div>
+</section>
+
+
+
+<div class="choose text-center d-lg-flex justify-content-center">
+	<div class="choose-header w-100">
+		<h2 class="heading" data-i18n="choose_title_1">致力于全球各类货物安全高效运输</h2>
+	</div>
+	<div class="choose-icon choose-icon-subtitle">
+		<div class="choose-subtitle w-100">
+			<div class="choose-subtitle-inner d-flex align-items-start justify-content-center flex-wrap">
+				<img src="images/images_lib/home/D.png" alt="" class="choose-subtitle-img" />
+				<div class="choose-subtitle-text" data-i18n="choose_subtext">
+					
+				</div>
+			</div>
+		</div>
+	</div>
+
+</div>
+
+<div class="choose text-center d-lg-flex justify-content-center in-view">
+	<div class="choose-header w-100">
+		<!-- <p class="route-map-eyebrow" data-i18n="route_map_eyebrow">Global Route Visibility</p> -->
+		<h2 class="heading route-map-heading" data-i18n="route_map_title">全球航线动态示意图</h2>
+	</div>
+	<div class="route-map-section py-5" id="route-map">
+		<div class="route-map-visual">
+			<div id="global-route-map" class="route-map-chart" aria-label="Global logistics route map"></div>
+			<div class="route-map-legend" aria-label="Route regions legend">
+				<span class="route-map-legend-item north-america"><i class="route-map-legend-swatch north-america"></i>北美</span>
+				<span class="route-map-legend-item western-africa"><i class="route-map-legend-swatch western-africa"></i>西非</span>
+				<span class="route-map-legend-item europe"><i class="route-map-legend-swatch europe"></i>欧洲</span>
+				<span class="route-map-legend-item southeast-asia"><i class="route-map-legend-swatch southeast-asia"></i>东南亚</span>
+				<span class="route-map-legend-item middle-east"><i class="route-map-legend-swatch middle-east"></i>中东</span>
+				<span class="route-map-legend-item south-america"><i class="route-map-legend-swatch south-america"></i>南美</span>
+			</div>
+			<p class="route-map-attribution"></p>
+		</div>
+	</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="clearfix"></div>
+<!-- //banner -->
+
+<!-- carousel -->
+
+
+<div class="tlinks" data-i18n="collect_from">Collect from <a href="http://www.cssmoban.com/"  title="网站模板">网站模板</a></div>
+<!-- about -->
+<section class="about py-5 choose text-center d-lg-flex justify-content-center in-view" id="how">
+	<div class="container py-lg-5">
+		<div class="choose-header w-100">
+			<h2 class="heading" data-i18n="section_about_title">THE 5TH CARGO FREIGHT FAIR IN GUANGZHOU</h2>
+		</div>
+		<div class="choose-icon choose-icon-subtitle">
+			<div class="choose-subtitle w-100">
+				<div class="choose-subtitle-inner d-flex align-items-start justify-content-center flex-wrap">
+					<img src="images/images_lib/home/C.png" alt="" class="choose-subtitle-img" />
+					<div class="choose-subtitle-text">
+						<div data-i18n="section_about_body">The 5th cargo freight fair was hold on May 20th to 21st in Guangzhou,China.
+							Joned Link Logistics have built good relationship with many logistics company who attended the fair. For covid-19,many companies are not able to come,but we had use online fair show to communicate with them. We are ready to build long-term business relationship with more and more partners.
+						</div>
+						</div>
+					</div>
+				</div>
+			</div>
+	</div>
+</section>
+<!-- //about -->
+
+<!-- stats -->
+<!-- <section class="stats py-5">
+	<div class="container py-lg-5 py-md-3">
+		<div class="row stat-grids">
+			<div class="col-lg-5">
+				<h4 class="heading mb-3">Logistics Statistical growth</h4>
+				<p class="">Integer pulvinar leo id viverrra feugiat. Pellentesque libero ut justo, semper at tempus vel, ultrices ipsum ligula. Nulla
+					sollicit udin velit. semper at tempus vel, ultrices in ligula leo sed viverra feugiat Nulla.</p>
+			</div>
+			<div class="col-lg-6 offset-lg-1 stats-right">
+				<div class="row stats-inner-grid">
+					<div class="col-sm-6 col-6">
+						<h4>950</h4>
+						<p>Satisfied <br>Clients</p>
+					</div>
+					<div class="col-sm-6 col-6">
+						<h4>250+</h4>
+						<p>Branches <br>Worldwide</p>
+					</div>
+				</div>
+				<div class="row stats-inner-grid mt-5">
+					<div class="col-sm-6 col-6">
+						<h4>350</h4>
+						<p>Shipments <br>Completed</p>
+					</div>
+					<div class="col-sm-6 col-6">
+						<h4>100%</h4>
+						<p>Safe <br>Shipping</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section> -->
+<!-- //stats -->
+
+
+
+<!--/Blog-Posts-->
+
+<!-- <section class="banner-bottom-w3layouts py-5" id="blog">
+	<div class="container">
+		<div class="inner-sec-w3ls py-lg-5 py-md-3">
+
+			<div class="row blog-sec">
+				<div class="col-lg-4 manager-img mb-lg-0 mb-4">
+			
+						<p class="mt-4 text-indent" data-i18n="blog_quote">"Our goal is to continue to build an organization that challenges traditional supply chain methodology. Through the use of state of the art technology and a team of client advocates, we are dedicated to putting our clients first, creating innovative global transportation and logistics services that are efficiently and cost-effectively addressing our client’s challenges.Our vision is to become the leader in providing our customers the best logistics services."</p>
+						<p class="mt-4" data-i18n="blog_author">
+						----------Denny Liu(Manager Director)
+					</p>
+				</div>
+				<div class="col-lg-4 col-md-6 about-in blog-grid-info text-left">
+					<div class="card img">
+						<div class="card-body img">
+							<img src="images/images_lib/home/A.jpg" alt="" class="img-fluid">
+							<div class="blog-des mt-3">
+							<h5 class="card-title mt-4" data-i18n="blog_card1_title">Air Shipping Cargo Transport</h5>
+							<p class="card-text" data-i18n="blog_card1_text">We can ship the cargo from all the ports in China by air.For some special cargo with batteries or with liquid,powder,we can ship it from Hongkong airport.
+								</p>
+								<a href="#" data-i18n="blog_card_more">Click More</a>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-6 about-in blog-grid-info text-left mt-md-0 mt-5">
+					<div class="card img">
+						<div class="card-body img">
+							<img src="images/images_lib/home/B_1.jpg" alt="" class="img-fluid">
+							<div class="blog-des mt-3">
+							<h5 class="card-title mt-4" data-i18n="blog_card2_title">Sea Shipping Cargo Transport</h5>
+							<p class="card-text" data-i18n="blog_card2_text">Our sea shipping services are including FCL,LCL. If you have several suppliers,we can collect your goods together and ship to your side with one shipment.
+								</p>
+								<a href="#" data-i18n="blog_card_more">Click More</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section> -->
+
+
+
+<!--//Blog-Posts-->
+
+<!-- footer-top -->
+<section class="footer-top py-5">
+	<div class="container">
+		<div class="row footer-top-grid">
+			<div class="col-sm-6">
+				<h3 data-i18n="footer_top_title">Contact Us</h3>
+				<p data-i18n="footer_top_body">Call us, we are 24/7 Helpline</p>
+			</div>
+			<div class="col-sm-6 text-sm-right mt-sm-0 mt-3">
+				<h3><span class="fa fa-phone" aria-hidden="true"></span> +86-17802096929</h3>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- //footer-top -->
+
+<!--footer -->
+<div class="footer footer_w3layouts_section_1its py-5" id="subscribe">
+	<div class="container pt-sm-4">
+		<div class="row footer-grid">
+			<div class="col-md-5 footer-grid_section_1its_w3">
+				<div class="footer-title">
+						<h3 data-i18n="footer_who_we_are">Who we are</h3>
+					</div>
+					<div class="footer-text">
+						<p data-i18n="footer_who_we_are_body">Joined l Link Logistics Co., Ltd. Are leading logistics company located in Shenzhen,China.We carry the shipment from China to worldwide countries both by air and sea.We have a young and powerful team to support you here.</p>
+					<ul class="social_section_1info">
+						<li><a href="#" class="w3_facebook"><i class="fa fa-facebook"></i></a></li>
+						<li><a href="#" class="w3_twitter"><i class="fa fa-twitter"></i></a></li>
+						<li><a href="#" class="w3_instagram"><i class="fa fa-instagram"></i></a></li>
+						<li><a href="#" class="w3_google"><i class="fa fa-google-plus"></i></a></li>
+					</ul>
+			</div>
+			</div>
+			<div class="col-md-3 col-sm-5 footer-grid_section_1its_w3 mt-md-0 mt-4">
+				<div class="footer-title">
+					<h3 data-i18n="footer_useful_links">Useful Links</h3>
+				</div>
+				<ul class="links">
+					<li><a href="about.html" data-i18n="footer_who_we_are">About Our Company</a></li>
+					<li><a href="services.html" data-i18n="nav_services">Logistics Services</a></li>
+					<li><a href="#" data-i18n="footer_terms">Terms & Conditions</a></li>
+					<li><a href="#" data-i18n="footer_privacy">Privacy Policy</a></li>
+				</ul>
+			</div>
+			<div class="col-md-4 col-sm-7 footer-grid_section_1its_w3 mt-md-0 mt-4">
+				<div class="footer-title">
+					<h3 data-i18n="footer_subscribe">Subscribe</h3>
+				</div>
+				<div class="footer-text">
+					<p data-i18n="footer_subscribe_body">By subscribing to our mailing list you will get latest news and updates from us.</p>
+					<form action="#" method="post">
+						<input type="email" name="Email" placeholder="Enter your email..." data-i18n-placeholder="footer_subscribe_placeholder" required="">
+						<button class="btn1"><i class="fa fa-paper-plane" aria-hidden="true"></i></button>
+						<div class="clearfix"> </div>
+					</form>
+				</div>
+			</div>
+			<div class="clearfix"></div>
+		</div>
+		<!-- move top -->
+		<div class="move-to-top text-center">
+			<a href="#home" class="move-top"><span class="fa fa-angle-double-up" aria-hidden="true"></span></a>
+		</div>
+		<!-- //move top -->
+		<div class="copyright">
+			<p data-i18n="footer_copyright">Copyright &copy; 2019.Company name All rights reserved by Joined Link Logistics Co., Ltd. 深圳市嘉领物流有限公��?/p>
+		</div>
+	</div>
+</div>
+<!-- //footer -->
+
+	<script src="js/echarts.min.js"></script>
+	<script src="js/world.js"></script>
+	<script src="js/i18n.js"></script>
+	<script>
+		document.addEventListener('DOMContentLoaded', function () {
+			var chartDom = document.getElementById('global-route-map');
+			if (!chartDom || typeof echarts === 'undefined') return;
+
+			var chart = echarts.init(chartDom);
+			var americaCountryNames = {
+				'Antigua and Barbuda': true,
+				'Argentina': true,
+				'Bahamas': true,
+				'Barbados': true,
+				'Belize': true,
+				'Bolivia': true,
+				'Brazil': true,
+				'Canada': true,
+				'Chile': true,
+				'Colombia': true,
+				'Costa Rica': true,
+				'Cuba': true,
+				'Dominica': true,
+				'Dominican Republic': true,
+				'Ecuador': true,
+				'El Salvador': true,
+				'Greenland': true,
+				'Grenada': true,
+				'Guatemala': true,
+				'Guyana': true,
+				'Haiti': true,
+				'Honduras': true,
+				'Jamaica': true,
+				'Mexico': true,
+				'Nicaragua': true,
+				'Panama': true,
+				'Paraguay': true,
+				'Peru': true,
+				'Saint Kitts and Nevis': true,
+				'Saint Lucia': true,
+				'Saint Vincent and the Grenadines': true,
+				'Suriname': true,
+				'Trinidad and Tobago': true,
+				'United States of America': true,
+				'Uruguay': true,
+				'Venezuela': true
+			};
+
+			function cloneGeoJson(geoJson) {
+				return JSON.parse(JSON.stringify(geoJson));
+			}
+
+			function visitCoordinates(coordinates, callback) {
+				if (!Array.isArray(coordinates)) return;
+				if (typeof coordinates[0] === 'number' && typeof coordinates[1] === 'number') {
+					callback(coordinates);
+					return;
+				}
+				coordinates.forEach(function (item) {
+					visitCoordinates(item, callback);
+				});
+			}
+
+			function shiftFeatureLongitudes(feature, offset) {
+				if (!feature || !feature.geometry || !feature.geometry.coordinates) return;
+				visitCoordinates(feature.geometry.coordinates, function (point) {
+					point[0] += offset;
+				});
+			}
+
+			function registerShiftedWorldMap() {
+				var originalMap = echarts.getMap && echarts.getMap('world');
+				if (!originalMap) return 'world';
+
+				var sourceGeoJson = originalMap.geoJSON || originalMap.geoJson;
+				if (!sourceGeoJson || !sourceGeoJson.features) return 'world';
+
+				var shiftedMapName = 'world-shifted-americas';
+				if (!echarts.getMap(shiftedMapName)) {
+					var shiftedGeoJson = cloneGeoJson(sourceGeoJson);
+					shiftedGeoJson.features.forEach(function (feature) {
+						var name = feature && feature.properties && feature.properties.name;
+						if (americaCountryNames[name]) {
+							shiftFeatureLongitudes(feature, 360);
+						}
+					});
+					echarts.registerMap(shiftedMapName, shiftedGeoJson);
+				}
+
+				return shiftedMapName;
+			}
+
+			function shiftPointIfNeeded(coord) {
+				if (!coord) return coord;
+				return coord[0] < -30 ? [coord[0] + 360, coord[1]] : coord.slice();
+			}
+
+			var mapName = registerShiftedWorldMap();
+			var geoCoordMap = {
+				'China': [104.2, 35.9],
+				'USA': shiftPointIfNeeded([-98.58, 39.83]),
+				'Canada': shiftPointIfNeeded([-106.35, 56.13]),
+				'Mexico': shiftPointIfNeeded([-102.55, 23.63]),
+				'Ghana': [-1.02, 7.95],
+				'Nigeria': [8.68, 9.08],
+				'Ivory Coast': [-5.55, 7.54],
+				'Benin': [2.32, 9.31],
+				'United Kingdom': [-3.44, 55.38],
+				'France': [2.21, 46.23],
+				'Germany': [10.45, 51.17],
+				'Netherlands': [5.29, 52.13],
+				'Belgium': [4.47, 50.50],
+				'Italy': [12.57, 41.87],
+				'Spain': [-3.75, 40.46],
+				'Poland': [19.15, 51.92],
+				'Thailand': [100.99, 15.87],
+				'Malaysia': [101.98, 4.21],
+				'Indonesia': [113.92, -0.79],
+				'Philippines': [121.77, 12.88],
+				'Laos': [102.50, 19.86],
+				'Vietnam': [108.28, 14.06],
+				'Singapore': [103.82, 1.35],
+				'Jordan': [36.24, 30.59],
+				'Iraq': [43.68, 33.22],
+				'UAE': [54.38, 23.42],
+				'Iran': [53.69, 32.43],
+				'Saudi Arabia': [45.08, 23.89],
+				'Qatar': [51.18, 25.35],
+				'Kuwait': [47.48, 29.31],
+				'Brazil': shiftPointIfNeeded([-51.93, -14.24]),
+				'Argentina': shiftPointIfNeeded([-63.62, -38.42]),
+				'Peru': shiftPointIfNeeded([-75.02, -9.19]),
+				'Venezuela': shiftPointIfNeeded([-66.59, 6.42]),
+				'Colombia': shiftPointIfNeeded([-74.30, 4.57])
+			};
+			var countryLabelMap = {
+				'China': { zh: '中国', en: 'China' },
+				'USA': { zh: '美国', en: 'USA' },
+				'Canada': { zh: '加拿大', en: 'Canada' },
+				'Mexico': { zh: '墨西哥', en: 'Mexico' },
+				'Ghana': { zh: '加纳', en: 'Ghana' },
+				'Nigeria': { zh: '尼日利亚', en: 'Nigeria' },
+				'Ivory Coast': { zh: '科特迪瓦', en: 'Ivory Coast' },
+				'Benin': { zh: '贝宁', en: 'Benin' },
+				'United Kingdom': { zh: '英国', en: 'United Kingdom' },
+				'France': { zh: '法国', en: 'France' },
+				'Germany': { zh: '德国', en: 'Germany' },
+				'Netherlands': { zh: '荷兰', en: 'Netherlands' },
+				'Belgium': { zh: '比利时', en: 'Belgium' },
+				'Italy': { zh: '意大利', en: 'Italy' },
+				'Spain': { zh: '西班牙', en: 'Spain' },
+				'Poland': { zh: '波兰', en: 'Poland' },
+				'Thailand': { zh: '泰国', en: 'Thailand' },
+				'Malaysia': { zh: '马来西亚', en: 'Malaysia' },
+				'Indonesia': { zh: '印度尼西亚', en: 'Indonesia' },
+				'Philippines': { zh: '菲律宾', en: 'Philippines' },
+				'Laos': { zh: '老挝', en: 'Laos' },
+				'Vietnam': { zh: '越南', en: 'Vietnam' },
+				'Singapore': { zh: '新加坡', en: 'Singapore' },
+				'Jordan': { zh: '约旦', en: 'Jordan' },
+				'Iraq': { zh: '伊拉克', en: 'Iraq' },
+				'UAE': { zh: '阿联酋', en: 'UAE' },
+				'Iran': { zh: '伊朗', en: 'Iran' },
+				'Saudi Arabia': { zh: '沙特', en: 'Saudi Arabia' },
+				'Qatar': { zh: '卡塔尔', en: 'Qatar' },
+				'Kuwait': { zh: '科威特', en: 'Kuwait' },
+				'Brazil': { zh: '巴西', en: 'Brazil' },
+				'Argentina': { zh: '阿根廷', en: 'Argentina' },
+				'Peru': { zh: '秘鲁', en: 'Peru' },
+				'Venezuela': { zh: '委内瑞拉', en: 'Venezuela' },
+				'Colombia': { zh: '哥伦比亚', en: 'Colombia' }
+			};
+
+			function getCurrentLanguage() {
+				try {
+					var urlLang = new URL(window.location.href).searchParams.get('lang');
+					if (urlLang === 'zh' || urlLang === 'en') return urlLang;
+				} catch (e) {
+					// ignore
+				}
+				var storedLang = localStorage.getItem('siteLanguage');
+				return storedLang === 'en' ? 'en' : 'zh';
+			}
+
+			function getCountryLabel(name) {
+				var labels = countryLabelMap[name];
+				var lang = getCurrentLanguage();
+				if (!labels) return name;
+				return labels[lang] || labels.zh || labels.en || name;
+			}
+
+			var routeGroups = [
+				{
+					key: 'north_america',
+					label: { zh: '北美', en: 'North America' },
+					color: '#7fb8ff',
+					countries: ['USA', 'Canada', 'Mexico']
+				},
+				{
+					key: 'western_africa',
+					label: { zh: '西非', en: 'Western Africa' },
+					color: '#73cfb2',
+					countries: ['Ghana', 'Nigeria', 'Ivory Coast', 'Benin']
+				},
+				{
+					key: 'europe',
+					label: { zh: '欧洲', en: 'Europe' },
+					color: '#95d67d',
+					countries: ['United Kingdom', 'France', 'Germany', 'Netherlands', 'Belgium', 'Italy', 'Spain', 'Poland']
+				},
+				{
+					key: 'southeast_asia',
+					label: { zh: '东南亚', en: 'Southeast Asia' },
+					color: '#78dfe1',
+					countries: ['Thailand', 'Malaysia', 'Indonesia', 'Philippines', 'Laos', 'Vietnam', 'Singapore']
+				},
+				{
+					key: 'middle_east',
+					label: { zh: '中东', en: 'Middle East' },
+					color: '#f6be7a',
+					countries: ['Jordan', 'Iraq', 'UAE', 'Iran', 'Saudi Arabia', 'Qatar', 'Kuwait']
+				},
+				{
+					key: 'south_america',
+					label: { zh: '南美', en: 'South America' },
+					color: '#f3a0b7',
+					countries: ['Brazil', 'Argentina', 'Peru', 'Venezuela', 'Colombia']
+				}
+			];
+
+			var countryRegionMap = {};
+			routeGroups.forEach(function (group) {
+				group.countries.forEach(function (country) {
+					countryRegionMap[country] = group;
+				});
+			});
+
+			function getRegionLabel(group) {
+				var lang = getCurrentLanguage();
+				return group.label[lang] || group.label.zh || group.label.en;
+			}
+
+			function convertLineData(countries) {
+				return countries.map(function (country) {
+					return {
+						fromName: 'China',
+						toName: country,
+						coords: [geoCoordMap['China'], geoCoordMap[country]]
+					};
+				});
+			}
+
+			function convertScatterData(names) {
+				return names.map(function (name) {
+					return {
+						name: name,
+						value: geoCoordMap[name]
+					};
+				});
+			}
+
+			function buildOption() {
+				var lineSeries = routeGroups.map(function (group) {
+					return {
+						name: getRegionLabel(group),
+						type: 'lines',
+						coordinateSystem: 'geo',
+						zlevel: 2,
+						effect: {
+							show: true,
+							period: 5,
+							trailLength: 0.24,
+							symbol: 'circle',
+							symbolSize: 4,
+							color: group.color
+						},
+						lineStyle: {
+							color: group.color,
+							width: 1.2,
+							type: 'solid',
+							opacity: 0.42,
+							curveness: 0.16
+						},
+						data: convertLineData(group.countries)
+					};
+				});
+
+				return {
+					backgroundColor: 'transparent',
+					legend: {
+						show: false
+					},
+					tooltip: {
+						trigger: 'item',
+						formatter: function (params) {
+							if (params.seriesType === 'lines') {
+								var region = countryRegionMap[params.data.toName];
+								var regionText = region ? ' (' + getRegionLabel(region) + ')' : '';
+								return getCountryLabel(params.data.fromName) + ' → ' + getCountryLabel(params.data.toName) + regionText;
+							}
+							return getCountryLabel(params.name);
+						}
+					},
+					geo: {
+						map: mapName,
+						roam: false,
+						center: [124, 29],
+						zoom: 1.40,
+						silent: true,
+						layoutCenter: ['47%', '48%'],
+						layoutSize: '168%',
+						itemStyle: {
+							areaColor: '#d3d3d3',
+							borderColor: '#ffffff',
+							borderWidth: 0.8
+						},
+						emphasis: {
+							itemStyle: {
+								areaColor: '#d3d3d3'
+							}
+						},
+						regions: [
+							{
+								name: 'China',
+								itemStyle: {
+									areaColor: '#e31b1b'
+								}
+							}
+						]
+					},
+					series: lineSeries.concat([
+						{
+							type: 'effectScatter',
+							coordinateSystem: 'geo',
+							zlevel: 3,
+							rippleEffect: {
+								brushType: 'stroke',
+								scale: 4
+							},
+							symbolSize: function (val, params) {
+								return params.data && params.data.name === 'China' ? 10 : 6;
+							},
+							itemStyle: {
+								color: function (params) {
+									if (params.data && params.data.name === 'China') return '#e31b1b';
+									var region = countryRegionMap[params.data.name];
+									return region ? region.color : '#ff7a21';
+								},
+								shadowBlur: 6,
+								shadowColor: 'rgba(148, 163, 184, 0.18)'
+							},
+							label: {
+								show: false,
+								position: 'right',
+								offset: [8, 0],
+								color: '#ff6d1b',
+								fontSize: 11,
+								fontWeight: 700,
+								lineHeight: 18,
+								formatter: function (params) {
+									return getCountryLabel(params.name);
+								}
+							},
+							emphasis: {
+								label: {
+									show: true
+								}
+							},
+							data: convertScatterData(Object.keys(geoCoordMap))
+						},
+						{
+							type: 'scatter',
+							coordinateSystem: 'geo',
+							zlevel: 4,
+							symbolSize: 12,
+							itemStyle: {
+								color: '#e31b1b'
+							},
+							label: {
+								show: true,
+								position: 'right',
+								offset: [10, 0],
+								color: '#e31b1b',
+								fontSize: 13,
+								fontWeight: 700,
+								formatter: function () {
+									return getCountryLabel('China');
+								}
+							},
+							data: [{
+								name: 'China',
+								value: geoCoordMap['China']
+							}]
+						}
+					])
+				};
+			}
+
+			try {
+				chart.setOption(buildOption());
+			} catch (error) {
+				console.error('Failed to render ECharts world map:', error);
+				chartDom.innerHTML = '<div class="route-map-fallback-text">地图数据加载失败，请刷新页面重试</div>';
+			}
+
+			document.querySelectorAll('.lang-link').forEach(function (link) {
+				link.addEventListener('click', function () {
+					window.requestAnimationFrame(function () {
+						chart.setOption(buildOption(), true);
+					});
+				});
+			});
+
+			var resizeChart = function () {
+				chart.resize();
+			};
+
+			window.addEventListener('resize', resizeChart);
+
+			if (typeof ResizeObserver !== 'undefined') {
+				var resizeObserver = new ResizeObserver(resizeChart);
+				resizeObserver.observe(chartDom);
+			}
+		});
+	</script>
+	<script>
+		// Fade in each .choose section when it scrolls into view.
+		// Minimal polyfill-friendly intersection observer.
+		document.addEventListener('DOMContentLoaded', function () {
+			var targets = Array.from(document.querySelectorAll('.choose'));
+			if (!targets.length || typeof IntersectionObserver === 'undefined') return;
+			var obs = new IntersectionObserver(function (entries, observer) {
+				entries.forEach(function (entry) {
+					if (!entry.isIntersecting) return;
+					entry.target.classList.add('in-view');
+					observer.unobserve(entry.target);
+				});
+			}, { threshold: 0.2 });
+			targets.forEach(function (target) {
+				obs.observe(target);
+			});
+		});
+	</script>
+</body>
+</html>
+
+
+
+
+
